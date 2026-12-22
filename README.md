@@ -51,7 +51,7 @@ Application (client) ID
 This is the value used in PowerShell:
 
 ```powershell
-$ClientId = "YOUR-CLIENT-ID"
+$ClientId = "YOUR_CLIENT_ID"
 ```
 
 ---
@@ -143,13 +143,13 @@ Still under API permissions:
 Click:
 
 ```text
-Grant admin consent for bctec.co.uk
+Grant admin consent for yourdomain.com
 ```
 
 The status should become:
 
 ```text
-Granted for bctec.co.uk
+Granted for yourdomain.com
 ```
 
 ---
@@ -186,18 +186,18 @@ Use:
 
 ```powershell
 Connect-PnPOnline `
-    -Url "https://YOURTENANT-admin.sharepoint.com" `
+    -Url "https://YOUR_TENANT-admin.sharepoint.com" `
     -Interactive `
-    -ClientId "YOUR-CLIENT-ID"
+    -ClientId "YOUR_CLIENT_ID"
 ```
 
 Example:
 
 ```powershell
 Connect-PnPOnline `
-    -Url "https://bcteccouk-admin.sharepoint.com" `
+    -Url "https://YOUR_TENANT-admin.sharepoint.com" `
     -Interactive `
-    -ClientId "23cccbe2-78f8-4659-8c4e-d7f828df07d4"
+    -ClientId "YOUR_CLIENT_ID"
 ```
 
 ---
